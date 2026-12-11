@@ -13,8 +13,8 @@ const posts = (await getPosts()).slice(0, 4);
   <section class="hero">
     <div class="hero-copy">
       <h1>Enes Demirağ</h1>
-      <p class="hero-subtitle">AI Engineer</p>
-      <p class="hero-description">I build AI products and the systems behind them. Based in Istanbul, I lead AI engineering at Klyft and build products of my own.</p>
+      <p class="hero-subtitle">{site.role}</p>
+      <p class="hero-description">{site.description}</p>
       <nav class="social-links" aria-label="Social links">
         {site.socials.map((link) => <a href={link.href} aria-label={link.label} title={link.label} target="_blank" rel="noopener noreferrer"><img src={link.icon} alt="" width="20" height="20" /></a>)}
       </nav>

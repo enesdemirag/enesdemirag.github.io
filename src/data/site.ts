@@ -1,7 +1,10 @@
+const role = "Senior AI Engineer";
+
 export const site = {
   name: "Enes Demirağ",
-  title: "Enes Demirağ — AI Engineer",
-  description: "I build AI products and the systems behind them. Notes on software, computer vision, and things I've learned while building.",
+  role,
+  title: `Enes Demirağ — ${role}`,
+  description: "I'm a freelance AI engineer based in Istanbul. I build AI systems for clients and develop my own products.",
   email: "ensdmrg@gmail.com",
   calendar: "https://cal.com/enesdemirag/meet",
   location: "Istanbul, Türkiye",

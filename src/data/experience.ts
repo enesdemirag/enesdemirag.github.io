@@ -115,17 +115,8 @@ const freelanceProjects: ExperienceItem[] = [
   },
 ];
 
-// Match the LinkedIn company order. The homepage stops after Baykar (the first six entries).
+// The homepage stops after Baykar (the first six entries).
 export const experience: Experience[] = [
-  {
-    name: "Klyft",
-    subtitle: "Lead AI Engineer · Full-time",
-    period: "Nov 2025 — Present",
-    description: "Leading AI engineering across agentic systems and product experiences.",
-    image: "/images/klyft.png",
-    monogram: "K",
-    href: "https://www.klyft-technologies.com",
-  },
   {
     name: "Freelance",
     subtitle: "Self-employed",
@@ -135,6 +126,15 @@ export const experience: Experience[] = [
     monogram: "F",
     href: null,
     projects: freelanceProjects,
+  },
+  {
+    name: "Klyft",
+    subtitle: "Lead AI Engineer · Full-time",
+    period: "Nov 2025 — Nov 2026",
+    description: "Led AI engineering across agentic systems and product experiences.",
+    image: "/images/klyft.png",
+    monogram: "K",
+    href: "https://www.klyft-technologies.com",
   },
   {
     name: "DiAS Teknoloji",
