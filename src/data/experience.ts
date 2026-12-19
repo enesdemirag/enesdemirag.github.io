@@ -22,7 +22,7 @@ export type Experience = ExperienceItem & {
 
 const freelanceProjects: ExperienceItem[] = [
   {
-    name: "BeneluxSoft B.V.",
+    name: "BeneluxSoft",
     subtitle: "AI Engineer · Freelance",
     period: "Apr 2026 — Present",
     description: "Building AI systems and backend services for an accounting platform.",
@@ -31,13 +31,20 @@ const freelanceProjects: ExperienceItem[] = [
     href: "https://beneluxsoft.com/",
   },
   {
-    name: "CallsReady",
-    subtitle: "Founder · Voice AI",
-    period: "Sep 2026 — Present",
-    description: "AI voice agents for incoming and outgoing business calls.",
+    name: "SonsuzGlobal",
+    subtitle: "Mobile Game Developer · Freelance",
+    description: "Building enterprise software and mobile games.",
+    image: "/images/sonsuzglobal-logo.svg",
+    monogram: "SG",
+    href: "https://sonsuzglobal.com",
+  },
+  {
+    name: "Answera Talk",
+    subtitle: "AI Voice Agents",
+    description: "Managed AI voice agents for inbound calls, outbound calls, and business tools.",
     image: "/images/callsready-logo.png",
-    monogram: "CR",
-    href: "https://callsready.com",
+    monogram: "AT",
+    href: "https://answera.talk",
   },
   {
     name: "foxperiment",
@@ -63,6 +70,14 @@ const freelanceProjects: ExperienceItem[] = [
     image: "/images/dedicode-logo.svg",
     monogram: "d",
     href: "https://dedicode.tr",
+  },
+  {
+    name: "CamKenarı",
+    subtitle: "Flight Deals Platform",
+    description: "Curated cheap flight deals from Turkey, linking straight to the booking page.",
+    image: "/images/camkenari-logo.png",
+    monogram: "CK",
+    href: "https://camkenari.net",
   },
   {
     name: "DiyetChat",
@@ -98,12 +113,13 @@ const freelanceProjects: ExperienceItem[] = [
     href: "https://answera.chat",
   },
   {
-    name: "Answera Talk",
-    subtitle: "AI Voice Agents",
-    description: "Managed AI voice agents for inbound calls, outbound calls, and business tools.",
-    image: "/images/answera-logo.png",
-    monogram: "AT",
-    href: "https://answera.talk",
+    name: "CallsReady",
+    subtitle: "Founder · Voice AI",
+    period: "Sep 2026 — Present",
+    description: "AI voice agents for incoming and outgoing business calls.",
+    image: "/images/callsready-logo.png",
+    monogram: "CR",
+    href: "https://callsready.com",
   },
   {
     name: "AnsweraEat",
@@ -115,8 +131,17 @@ const freelanceProjects: ExperienceItem[] = [
   },
 ];
 
-// The homepage stops after Baykar (the first six entries).
+// The homepage stops after Baykar (the first seven entries).
 export const experience: Experience[] = [
+  {
+    name: "Synaps",
+    subtitle: "Senior AI Engineer",
+    period: "Nov 2026 — Present",
+    description: "Building AI services and workflows that bring agentic features to the web app.",
+    image: "/images/synaps-logo.svg",
+    monogram: "S",
+    href: "https://synaps.app",
+  },
   {
     name: "Freelance",
     subtitle: "Self-employed",
