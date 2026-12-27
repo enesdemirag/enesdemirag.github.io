@@ -2,6 +2,7 @@ type ExperienceItem = {
   name: string;
   subtitle: string;
   period?: string;
+  status?: string;
   description: string;
   image: string | null;
   monogram: string;
@@ -39,7 +40,7 @@ const freelanceProjects: ExperienceItem[] = [
     href: "https://sonsuzglobal.com",
   },
   {
-    name: "Answera Talk",
+    name: "AnsweraTalk",
     subtitle: "AI Voice Agents",
     description: "Managed AI voice agents for inbound calls, outbound calls, and business tools.",
     image: "/images/callsready-logo.png",
@@ -55,7 +56,7 @@ const freelanceProjects: ExperienceItem[] = [
     href: "https://foxperiment.com",
   },
   {
-    name: "Destek Chat",
+    name: "DestekChat",
     subtitle: "Founder · Customer Support AI",
     period: "Nov 2025 — Present",
     description: "Creating an AI customer support assistant for small businesses.",
@@ -72,39 +73,6 @@ const freelanceProjects: ExperienceItem[] = [
     href: "https://dedicode.tr",
   },
   {
-    name: "CamKenarı",
-    subtitle: "Flight Deals Platform",
-    description: "Curated cheap flight deals from Turkey, linking straight to the booking page.",
-    image: "/images/camkenari-logo.png",
-    monogram: "CK",
-    href: "https://camkenari.net",
-  },
-  {
-    name: "DiyetChat",
-    subtitle: "AI Product · Nutrition",
-    description: "A WhatsApp nutrition coach for meal planning, food logging, and daily guidance.",
-    image: "/images/diyetchat-logo.png",
-    monogram: "DC",
-    href: "https://wa.me/905356509181?text=Merhaba%2C%20DiyetChat%20kullanmaya%20ba%C5%9Flamak%20istiyorum.",
-  },
-  {
-    name: "HealPot",
-    subtitle: "Google Health MCP",
-    description: "Read-only Google Health tools for AI assistants, with hosted and self-hosted options.",
-    image: "/images/healpot-logo.png",
-    monogram: "H",
-    href: "https://googlehealth.enesdemirag.com/",
-  },
-  {
-    name: "ShelfScan",
-    subtitle: "Co-Founder · Mobile AI",
-    period: "Jan — Nov 2025",
-    description: "An AI food scanner for ingredients, nutrition, and dietary needs.",
-    image: "/images/shelf-scan.png",
-    monogram: "S",
-    href: "https://shelf-scan-4358b.web.app",
-  },
-  {
     name: "Answera Chat",
     subtitle: "AI Customer Support Assistant",
     description: "An AI assistant for customer support, instant replies, and lead capture.",
@@ -113,25 +81,17 @@ const freelanceProjects: ExperienceItem[] = [
     href: "https://answera.chat",
   },
   {
-    name: "CallsReady",
-    subtitle: "Founder · Voice AI",
-    period: "Sep 2026 — Present",
-    description: "AI voice agents for incoming and outgoing business calls.",
-    image: "/images/callsready-logo.png",
-    monogram: "CR",
-    href: "https://callsready.com",
-  },
-  {
-    name: "AnsweraEat",
-    subtitle: "Local Food Ordering",
-    description: "A food ordering platform for local restaurants and cafés.",
-    image: "/images/answeraeat-logo.png",
-    monogram: "AE",
-    href: "https://answeraeat-customer.onrender.com",
+    name: "Outlier",
+    subtitle: "AI Trainer (RLHF & Red Teaming) · Part-time",
+    period: "Nov 2024 — Apr 2025",
+    description: "Evaluated and challenged AI model responses to improve quality and safety.",
+    image: "/images/outlier-logo.svg",
+    monogram: "O",
+    href: "https://outlier.ai",
   },
 ];
 
-// The homepage stops after Baykar (the first seven entries).
+// The homepage stops after Baykar (the first six entries).
 export const experience: Experience[] = [
   {
     name: "Synaps",
@@ -145,7 +105,7 @@ export const experience: Experience[] = [
   {
     name: "Freelance",
     subtitle: "Self-employed",
-    period: "Nov 2025 — Present",
+    period: "Nov 2024 — Present",
     description: "Independent AI engineering, consulting, and products of my own.",
     image: "/images/freelance-logo.png",
     monogram: "F",
@@ -182,15 +142,6 @@ export const experience: Experience[] = [
       { title: "Lead MLOps Engineer", employmentType: "Full-time", period: "Oct 2024 — Nov 2025" },
       { title: "MLOps Engineer", employmentType: "Full-time", period: "Jul 2022 — Oct 2024" },
     ],
-  },
-  {
-    name: "Outlier",
-    subtitle: "AI Trainer (RLHF & Red Teaming) · Part-time",
-    period: "Nov 2024 — Apr 2025",
-    description: "Evaluated and challenged AI model responses to improve quality and safety.",
-    image: "/images/outlier.png",
-    monogram: "O",
-    href: "https://outlier.ai",
   },
   {
     name: "Baykar Technologies",
@@ -232,6 +183,52 @@ export const experience: Experience[] = [
     image: "/images/itu.png",
     monogram: "ITU",
     href: "https://bidb.itu.edu.tr/",
+  },
+];
+
+export const sideProjects: Experience[] = [
+  {
+    name: "CamKenarı",
+    subtitle: "Flight Deals Platform",
+    description: "Curated cheap flight deals from Turkey, linking straight to the booking page.",
+    image: "/images/camkenari-logo.png",
+    monogram: "CK",
+    href: "https://camkenari.net",
+  },
+  {
+    name: "HealPot",
+    subtitle: "Google Health MCP",
+    description: "Read-only Google Health tools for AI assistants, with hosted and self-hosted options.",
+    image: "/images/healpot-logo.png",
+    monogram: "H",
+    href: "https://googlehealth.enesdemirag.com/",
+  },
+  {
+    name: "ShelfScan",
+    subtitle: "Co-Founder · Mobile AI",
+    period: "Jan — Nov 2025",
+    description: "An AI food scanner for ingredients, nutrition, and dietary needs.",
+    image: "/images/shelf-scan.png",
+    monogram: "S",
+    href: "https://shelf-scan-4358b.web.app",
+  },
+  {
+    name: "DiyetChat",
+    subtitle: "AI Product · Nutrition",
+    status: "Archived",
+    description: "A WhatsApp nutrition coach for meal planning, food logging, and daily guidance.",
+    image: "/images/diyetchat-logo.png",
+    monogram: "DC",
+    href: null,
+  },
+  {
+    name: "AnsweraEat",
+    subtitle: "Local Food Ordering",
+    status: "Archived",
+    description: "A food ordering platform for local restaurants and cafés.",
+    image: "/images/answeraeat-logo.png",
+    monogram: "AE",
+    href: null,
   },
 ];
 

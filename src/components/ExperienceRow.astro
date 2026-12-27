@@ -13,7 +13,10 @@ const rowHref = expandable ? null : item.href;
       {item.image ? <img src={item.image} alt="" loading="lazy" /> : <span>{item.monogram}</span>}
     </span>
     <div class="experience-copy">
-      <h3 class="experience-name">{item.name}</h3>
+      <h3 class="experience-name">
+        {item.name}
+        {item.status && <span class="experience-status">{item.status}</span>}
+      </h3>
       <span class="experience-subtitle">{item.subtitle}{item.period && <span class="experience-period"> · {item.period}</span>}</span>
       <span class="experience-description">{item.description}</span>
     </div>
@@ -83,7 +86,8 @@ const rowHref = expandable ? null : item.href;
   .experience-logo img[src="/images/dias.jpg"] { object-fit: cover; object-position: center; }
   .experience-logo img[src="/images/beneluxsoft-logo.png"], .project-logo img[src="/images/beneluxsoft-logo.png"] { padding: 6px; background: #fff; }
   .experience-copy { display: grid; gap: 2px; min-width: 0; }
-  .experience-name { margin: 0; color: var(--ink); font-size: 1rem; font-weight: 650; line-height: 1.6; letter-spacing: -.01em; transition: color .15s; }
+  .experience-name { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; margin: 0; color: var(--ink); font-size: 1rem; font-weight: 650; line-height: 1.6; letter-spacing: -.01em; transition: color .15s; }
+  .experience-status { padding: 1px 7px; border: 1px solid var(--line); border-radius: 999px; background: var(--soft); color: var(--faint); font-size: .72rem; font-weight: 500; line-height: 1.5; letter-spacing: 0; }
   .experience-subtitle { color: var(--ink); font-size: .875rem; font-weight: 500; }
   .experience-period { color: var(--faint); font-weight: 400; }
   .experience-description { color: var(--muted); font-size: .875rem; line-height: 1.45; }
