@@ -73,14 +73,6 @@ const freelanceProjects: ExperienceItem[] = [
     href: "https://dedicode.tr",
   },
   {
-    name: "Answera Chat",
-    subtitle: "AI Customer Support Assistant",
-    description: "An AI assistant for customer support, instant replies, and lead capture.",
-    image: "/images/answera-logo.png",
-    monogram: "AC",
-    href: "https://answera.chat",
-  },
-  {
     name: "Outlier",
     subtitle: "AI Trainer (RLHF & Red Teaming) · Part-time",
     period: "Nov 2024 — Apr 2025",
@@ -228,6 +220,15 @@ export const sideProjects: Experience[] = [
     description: "A food ordering platform for local restaurants and cafés.",
     image: "/images/answeraeat-logo.png",
     monogram: "AE",
+    href: null,
+  },
+  {
+    name: "AnsweraChat",
+    subtitle: "AI Customer Support Assistant",
+    status: "Archived",
+    description: "An AI assistant for customer support, instant replies, and lead capture.",
+    image: "/images/answera-logo.png",
+    monogram: "AC",
     href: null,
   },
 ];
