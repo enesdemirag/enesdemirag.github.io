@@ -114,15 +114,6 @@ export const experience: Experience[] = [
     href: "https://www.klyft-technologies.com",
   },
   {
-    name: "DiAS Teknoloji",
-    subtitle: "Senior AI Engineer · Full-time",
-    period: "Feb — Nov 2025",
-    description: "Worked on OCR and AI systems within a large software platform.",
-    image: "/images/dias.jpg",
-    monogram: "D",
-    href: "https://diasteknoloji.com/",
-  },
-  {
     name: "Chooch AI",
     subtitle: "Full-time",
     period: "Jul 2022 — Nov 2025",
@@ -134,6 +125,15 @@ export const experience: Experience[] = [
       { title: "Lead MLOps Engineer", employmentType: "Full-time", period: "Oct 2024 — Nov 2025" },
       { title: "MLOps Engineer", employmentType: "Full-time", period: "Jul 2022 — Oct 2024" },
     ],
+  },
+  {
+    name: "DiAS Teknoloji",
+    subtitle: "Senior AI Engineer · Full-time",
+    period: "Jan — Oct 2025",
+    description: "Worked on OCR and AI systems within a large software platform.",
+    image: "/images/dias.jpg",
+    monogram: "D",
+    href: "https://diasteknoloji.com/",
   },
   {
     name: "Baykar Technologies",
@@ -211,7 +211,7 @@ export const sideProjects: Experience[] = [
     description: "A WhatsApp nutrition coach for meal planning, food logging, and daily guidance.",
     image: "/images/diyetchat-logo.png",
     monogram: "DC",
-    href: null,
+    href: "https://wa.me/905356509181?text=Merhaba%2C%20DiyetChat%20kullanmaya%20ba%C5%9Flamak%20istiyorum.",
   },
   {
     name: "AnsweraEat",
@@ -220,7 +220,7 @@ export const sideProjects: Experience[] = [
     description: "A food ordering platform for local restaurants and cafés.",
     image: "/images/answeraeat-logo.png",
     monogram: "AE",
-    href: null,
+    href: "https://answeraeat-customer.beneluxsoft.workers.dev",
   },
   {
     name: "AnsweraChat",
@@ -229,7 +229,7 @@ export const sideProjects: Experience[] = [
     description: "An AI assistant for customer support, instant replies, and lead capture.",
     image: "/images/answera-logo.png",
     monogram: "AC",
-    href: null,
+    href: "https://answera.chat",
   },
 ];
 
